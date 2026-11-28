@@ -9,6 +9,7 @@ mkdir -p ./phix_clean/phix_clean_fastqc/
 mkdir -p ./human_clean/human_clean_fastqc/
 mkdir -p ./clean_fastq/clean_fastqc/
 
+
 sample=$(sed -n "${SLURM_ARRAY_TASK_ID}p" sample_recovery_g.txt)
 
 # Use sample name for log output
